@@ -40,15 +40,16 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <table>
 <thead><tr><th>Donnée</th><th>À quoi elle sert</th><th>Où elle est</th></tr></thead>
 <tbody>
-<tr><th>Ta progression</th><td data-t="À quoi elle sert">Reprendre le jeu là où tu l’as laissé&nbsp;: épreuves, parties, trophées, réglages, et les prénoms écrits pour une partie à deux.</td><td data-t="Où elle est">Dans ton navigateur. Avec un compte&nbsp;: aussi dans une base de Google en Europe (Paris).</td></tr>
+<tr><th>Ta progression</th><td data-t="À quoi elle sert">Reprendre le jeu là où tu l’as laissé&nbsp;: leçons, parties, trophées, réglages, et les prénoms écrits pour une partie à deux.</td><td data-t="Où elle est">Dans ton navigateur. Avec un compte&nbsp;: aussi dans une base de Google en Europe (Paris).</td></tr>
 <tr><th>Ton identifiant</th><td data-t="À quoi elle sert">Une suite de lettres et de chiffres, donnée à ta connexion. Elle relie ta progression à ton compte.</td><td data-t="Où elle est">Dans la même base, en Europe.</td></tr>
 <tr><th>Tes parties en ligne</th><td data-t="À quoi elle sert">Jouer contre quelqu’un&nbsp;: tes coups et leur heure, si tu es là en ce moment, ton niveau quand tu cherches quelqu’un, ton nom tiré au sort, le visage que tu choisis, et les phrases toutes prêtes que tu dis.</td><td data-t="Où elle est">Dans une autre base de Google en Europe (Belgique). L’autre personne les voit. Les parties pour la couronne, et le nom tiré au sort de qui la porte, sont visibles par tout le monde.</td></tr>
-<tr><th>Ton identifiant anonyme</th><td data-t="À quoi elle sert">Savoir quels coups sont les tiens. Il est créé quand tu appuies sur «&nbsp;Entrer&nbsp;» dans «&nbsp;Jouer en ligne&nbsp;». Il ne contient ni nom, ni adresse.</td><td data-t="Où elle est">Dans ton navigateur, et dans le service de connexion de Google (Firebase Authentication), aux États-Unis.</td></tr>
+<tr><th>Tes échanges à la brocante</th><td data-t="À quoi elle sert">Dans la brocante, un panneau montre les échanges proposés par les joueurs. Si tu y épingles un papier, les autres joueurs voient ton nom tiré au sort, le visage que tu as choisi, ton rang dans le jeu, la pièce que tu donnes et celle que tu cherches. Si tu prends un papier, la personne qui l’a épinglé voit ton nom tiré au sort et le visage que tu as choisi.</td><td data-t="Où elle est">Dans la même base que les parties en ligne, avec ton identifiant anonyme, ou celui de ton compte si tu en as un. Tout le monde peut lire le panneau, même sans compte. Le jeu lit ce panneau quand tu l’ouvres. Si tu as déjà un nom tiré au sort, il le lit dès que tu entres dans la brocante.</td></tr>
+<tr><th>Ton identifiant anonyme</th><td data-t="À quoi elle sert">Savoir quels coups sont les tiens. Il est créé quand tu appuies sur «&nbsp;Entrer&nbsp;» dans «&nbsp;Jouer en ligne&nbsp;», ou à ton premier échange sur le panneau de la brocante. Il ne contient ni nom, ni adresse.</td><td data-t="Où elle est">Dans ton navigateur, et dans le service de connexion de Google (Firebase Authentication), aux États-Unis.</td></tr>
 <tr><th>Ton adresse e-mail, ton nom et ta photo Google</th><td data-t="À quoi elle sert">Te reconnaître quand tu te connectes, et t’afficher quel compte est ouvert. Le jeu ne les recopie pas dans sa base et ne t’écrit jamais.</td><td data-t="Où elle est">Dans le service de connexion de Google (Firebase Authentication), aux États-Unis.</td></tr>
-<tr><th>Ton adresse IP et le type de ton navigateur</th><td data-t="À quoi elle sert">La sécurité&nbsp;: repérer les abus et les pannes.</td><td data-t="Où elle est">Dans les journaux de Google, quand tu as un compte ou que tu joues en ligne, et de l’hébergeur du site, GitHub (États-Unis).</td></tr>
+<tr><th>Ton adresse IP et le type de ton navigateur</th><td data-t="À quoi elle sert">La sécurité&nbsp;: repérer les abus et les pannes.</td><td data-t="Où elle est">Dans les journaux de Google, quand tu as un compte ou que tu joues en ligne ou que tu ouvres le panneau de la brocante, et de l’hébergeur du site, GitHub (États-Unis).</td></tr>
 </tbody>
 </table>
-<p>Se connecter est facultatif. Tant que tu ne te connectes pas et que tu ne joues pas en ligne, rien n’est envoyé à Google.</p>
+<p>Se connecter est facultatif. Tant que tu ne te connectes pas, que tu ne joues pas en ligne et que tu n’ouvres pas le panneau de la brocante, rien n’est envoyé à Google.</p>
 <p>Le jeu n’utilise aucun cookie de publicité ou de mesure. Il garde seulement dans ton navigateur ce qu’il faut pour fonctionner.</p>
 
 <h2>Combien de temps</h2>
@@ -57,13 +58,14 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <li>En ligne&nbsp;: tant que ton compte existe. Un compte qui n’a pas servi depuis deux ans est supprimé dans l’année.</li>
 <li>Une partie en ligne s’efface quand les deux personnes en sont sorties. Si une page s’est fermée trop tôt, elle s’efface dans l’année.</li>
 <li>Une partie pour la couronne reste&nbsp;: elle prouve qui la porte. On y lit des noms tirés au sort et des identifiants, jamais un vrai nom.</li>
+<li>Un papier disparaît du panneau de la brocante quand on le prend, quand on le retire, ou au bout de trois jours. S’il a été pris, la base le garde jusqu’à ce que la personne qui l’avait épinglé vienne chercher sa pièce. Un papier oublié s’efface en général au bout d’un mois, sinon dans l’année.</li>
 <li>Après une suppression, les copies de secours de Google disparaissent en 180 jours au plus.</li>
 <li>Journaux techniques&nbsp;: quelques semaines chez Google. L’hébergeur a ses propres durées.</li>
 </ul>
 
 <h2>Comment tout effacer</h2>
 <p>Dans le jeu, ouvre Réglages, puis Sauvegarde, et choisis <b>Supprimer mon compte et mes données</b>. Ta progression en ligne et ton compte sont effacés tout de suite. Coche la case si tu veux aussi vider ton appareil.</p>
-<p>Pour le jeu en ligne sans compte&nbsp;: ouvre «&nbsp;Jouer en ligne&nbsp;», touche ton nom, puis <b>Oublier ce nom</b>. Le nom tiré au sort, le visage choisi et ton identifiant anonyme sont effacés de ce navigateur.</p>
+<p>Pour le jeu en ligne sans compte&nbsp;: ouvre «&nbsp;Jouer en ligne&nbsp;», touche ton nom, puis <b>Oublier ce nom</b>. Le nom tiré au sort, le visage choisi et ton identifiant anonyme sont effacés de ce navigateur, et tes papiers quittent le panneau de la brocante.</p>
 <p>Tu peux aussi retirer l’accès du jeu depuis ton compte Google&nbsp;: <a href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a>.</p>
 
 <h2>Tes droits</h2>
