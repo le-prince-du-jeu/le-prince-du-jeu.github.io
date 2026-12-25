@@ -1,0 +1,195 @@
+SONS DU PRINCE DU JEU : provenance et licences
+
+Tous les fichiers de ce dossier sont faits uniquement d'enregistrements sous Creative Commons Zero 1.0 (CC0, domaine public) :
+https://creativecommons.org/publicdomain/zero/1.0/
+Aucune attribution n'est exigée ; les auteurs sont cités par courtoisie. Les extraits ont été coupés, filtrés, mélangés et mis en boucle pour le jeu.
+
+Fichiers : base.mp3 (interface, plateaux), m_<matière>.mp3 (pièces), a_<lieu>.mp3 (ambiances).
+Le souffle du vent est en partie calculé (aucune source extérieure).
+
+1. Enregistrements déposés sur Freesound (freesound.org), licence CC0 1.0, obtenus par le jeu de données FSD50K (Fonseca et al., Universitat Pompeu Fabra, zenodo.org/record/4060432) : 178 sons.
+   Numéro Freesound (page : https://freesound.org/s/<numéro>/) | titre | auteur | fichiers du jeu
+
+   45579 | pan_hiss.wav | burriss | a_usine.mp3
+   51161 | Plate.wav | RutgerMuller | base.mp3 et m_*.mp3
+   60467 | teasounds_click.01.wav | thumpmonk | base.mp3 et m_*.mp3
+   60468 | teasounds_click.02.wav | thumpmonk | base.mp3 et m_*.mp3
+   60469 | teasounds_click.03.wav | thumpmonk | base.mp3 et m_*.mp3
+   60470 | teasounds_click.04.wav | thumpmonk | base.mp3 et m_*.mp3
+   60471 | teasounds_click.05.wav | thumpmonk | base.mp3 et m_*.mp3
+   60472 | teasounds_click.06.wav | thumpmonk | base.mp3 et m_*.mp3
+   60473 | teasounds_click.07.wav | thumpmonk | base.mp3 et m_*.mp3
+   60474 | teasounds_trans.01.wav | thumpmonk | base.mp3 et m_*.mp3
+   60475 | teasounds_trans.02.wav | thumpmonk | base.mp3 et m_*.mp3
+   60476 | teasounds_trans.03.wav | thumpmonk | base.mp3 et m_*.mp3
+   60477 | teasounds_trans.04.wav | thumpmonk | base.mp3 et m_*.mp3
+   69509 | ruin wind.wav | Zixem | a_dark.mp3, a_neige.mp3
+   72718 | Tawny Owl (echoed).wav | nigelcoop | a_nuit.mp3
+   77468 | Sea-waves medium 02-090714.wav | ra_gun | a_port.mp3
+   95264 | tree_creak_06.wav | Department64 | a_neige.mp3, a_port.mp3
+   103998 | Wood_Knocks.aif | RutgerMuller | a_theatre.mp3, base.mp3 et m_*.mp3
+   104001 | Wood_Knocks_4.aif | RutgerMuller | base.mp3 et m_*.mp3
+   104368 | Metal Object Tapped.aif | RutgerMuller | base.mp3 et m_*.mp3
+   116352 | 57.wav | atonia | a_gouffre.mp3, a_ombres.mp3
+   116355 | 60.wav | atonia | a_ombres.mp3, base.mp3 et m_*.mp3
+   116357 | 62.wav | atonia | a_dark.mp3, a_gouffre.mp3
+   116359 | 64.wav | atonia | a_dark.mp3, a_gouffre.mp3, base.mp3 et m_*.mp3
+   116362 | 67.wav | atonia | a_ombres.mp3, base.mp3 et m_*.mp3
+   116364 | 69.wav | atonia | a_dark.mp3, base.mp3 et m_*.mp3
+   116366 | 71.wav | atonia | a_dark.mp3, base.mp3 et m_*.mp3
+   116367 | 72.wav | atonia | base.mp3 et m_*.mp3
+   116369 | 74.wav | atonia | base.mp3 et m_*.mp3
+   116371 | 76.wav | atonia | a_ombres.mp3
+   116374 | 79.wav | atonia | a_nuit.mp3, base.mp3 et m_*.mp3
+   116376 | 81.wav | atonia | base.mp3 et m_*.mp3
+   116378 | 83.wav | atonia | base.mp3 et m_*.mp3
+   116379 | 84.wav | atonia | a_usine.mp3
+   116381 | 86.wav | atonia | base.mp3 et m_*.mp3
+   118985 | male-foot-walk-marble-stereo.aif | ragamuffin | a_cloitre.mp3, a_palais.mp3
+   119917 | Ice Cubes Dropped in a Glass.aif | ftpalad | base.mp3 et m_*.mp3
+   120107 | Bird Wings.aif | TOC1 | a_cloitre.mp3
+   130368 | CaveRiver-02.mp3 | jpdeglet69 | a_dark.mp3, a_gouffre.mp3
+   130501 | VISARENDE.mp3 | dawidsounds | a_sky.mp3
+   134772 | CricketFallEveningNov2011.wav | kvgarlic | a_desert.mp3, a_nuit.mp3
+   147898 | tinkling_brass_bells.wav | mannhawks | base.mp3 et m_*.mp3
+   163731 | pouring water short.wav | mrbriandesign | a_tavern.mp3
+   164911 | Sea Wave.wav | metaepitome | a_port.mp3
+   174899 | 110717_02 (4) seagull.wav | toiletrolltube | a_port.mp3
+   174905 | 110728_01 (6) seagull.wav | toiletrolltube | a_port.mp3
+   175417 | Modulation with Wood.aif | Housed1J | base.mp3 et m_*.mp3
+   177214 | Ice Crack 8.wav | ecfike | a_neige.mp3, base.mp3 et m_*.mp3
+   179906 | shipyard4 | timsc | a_port.mp3
+   189528 | Turdus_merula_04.wav | tinga | a_forest.mp3
+   189529 | Turdus_merula_09.wav | tinga | a_forest.mp3
+   189531 | Turdus_merula_28.wav | tinga | a_cloitre.mp3, a_garden.mp3
+   189532 | Turdus_merula_29.wav | tinga | a_cloitre.mp3, a_garden.mp3
+   189536 | Turdus_merula_21.wav | tinga | a_cloitre.mp3, a_forest.mp3, a_garden.mp3
+   189540 | Turdus_merula_25.wav | tinga | a_garden.mp3
+   189541 | Turdus_merula_13.wav | tinga | a_garden.mp3
+   189551 | Turdus_merula_31.wav | tinga | a_forest.mp3, a_garden.mp3
+   189553 | Turdus_merula_32.wav | tinga | a_garden.mp3
+   191489 | Metal Tap | Alteration | base.mp3 et m_*.mp3
+   193784 | Water fountain | jhumbucker | a_cloitre.mp3
+   206153 | Glassmovement44.wav | ahill86 | base.mp3 et m_*.mp3
+   209619 | 20131204_leaves_H2nextXY.wav | Soundscape_Leuphana | a_forest.mp3
+   210585 | crickets ambient background.wav | Agonda | a_nuit.mp3
+   211246 | PageRustle | Tomoyo Ichijouji | a_cloitre.mp3, base.mp3 et m_*.mp3
+   214191 | ceramicCups3.wav | kikuchiyo | a_tavern.mp3
+   235463 | Wind_Chimes_single.wav | jcdecha | a_sky.mp3
+   235465 | Sleigh_Bells_fast.wav | jcdecha | a_neige.mp3
+   235497 | glass jar_tap_fingernail.wav | ekfink | base.mp3 et m_*.mp3
+   242232 | LongChuckle1.wav | ehohnke | a_tavern.mp3
+   249806 | Dripping Water.wav | spookymodem | a_dark.mp3, a_gouffre.mp3
+   254505 | copper bells.wav | adambar | a_desert.mp3, base.mp3 et m_*.mp3
+   260122 | Indoor adult murmur, medium group.wav | SpliceSound | a_tavern.mp3
+   260123 | Indoor adult murmur, large group.wav | SpliceSound | a_tavern.mp3, a_theatre.mp3
+   261847 | Staten Island Ferry Horn (Close).mp3 | nathanvladimirovich | a_port.mp3
+   262635 | Ice Crack 1 | j_p_higgins | base.mp3 et m_*.mp3
+   262699 | Walking on Snow | mamos2 | a_neige.mp3
+   263925 | Ice 4  - Slow | JarredGibb | base.mp3 et m_*.mp3
+   271038 | Cooing Doves | FairhavenCollection | a_garden.mp3
+   276279 | fountain, stream, water | blukotek | a_cloitre.mp3
+   279047 | Sea waves in a cave | Eelke | a_gouffre.mp3
+   316579 | Water_Paddle_med_017.wav | EpicWizard | a_port.mp3
+   319154 | Index Card Flips (handle business paper mvmt) 02.wav | cmorris035 | base.mp3 et m_*.mp3
+   319619 | Hawk,Cry,Bird,Ext.wav | Framing_Noise | a_desert.mp3
+   323626 | Old clock tick-tock | Duasun | a_palais.mp3, a_usine.mp3
+   331685 | GullsChatter.wav | LouisDirector | a_port.mp3
+   331965 | Copper Teaspoons.wav | dmunk | base.mp3 et m_*.mp3
+   336328 | gear-spinning-loop | newagesoup | a_usine.mp3
+   338824 | gray woodpecker.wav | Garuda1982 | a_forest.mp3
+   339640 | Glas D1.wav | prodepha | a_gouffre.mp3, a_nuit.mp3, a_palais.mp3
+   341579 | ice_in_glass.aiff | athenspublic | base.mp3 et m_*.mp3
+   343741 | cave 02 | rucisko | a_dark.mp3
+   344967 | Man Doing Dove Call | mrmunk | a_cloitre.mp3, a_forest.mp3
+   353105 | place glass object.wav | milpower | base.mp3 et m_*.mp3
+   353884 | Chamber Ensemble Tuning 3.wav | Cunningar0807 | a_theatre.mp3
+   363092 | Fire Crackle and Flames 002 | FractalStudios | a_ombres.mp3, a_palais.mp3, a_tavern.mp3
+   367328 | 160170_wind blowing curtain_OWI.WAV | CarloVan19 | a_ombres.mp3, a_palais.mp3, a_sky.mp3
+   368522 | Claves_Oneshot_Smartphone_Recording_03 | cabled_mess | base.mp3 et m_*.mp3
+   369546 | Birds chirping | cafity | a_garden.mp3
+   369981 | Stone dropping to ground_northern87 | northern87 | base.mp3 et m_*.mp3
+   371719 | F8_wind leaves.mp3 | Iamgiorgio | a_sky.mp3
+   372710 | Cello Section - tight pizzicato - A3 (pizzT_A2_v1_RR1.wav) | Samulis | base.mp3 et m_*.mp3
+   372715 | Cello Section - tight pizzicato - D3 (pizzT_D2_v1_RR1.wav) | Samulis | base.mp3 et m_*.mp3
+   373364 | Glockenspiel - C5 (glock_medium_C5.wav) | Samulis | a_usine.mp3, base.mp3 et m_*.mp3
+   373365 | Glockenspiel - C6 (glock_medium_C6.wav) | Samulis | a_nuit.mp3, base.mp3 et m_*.mp3
+   373368 | Glockenspiel - F#5 (glock_medium_G5.wav) | Samulis | a_nuit.mp3, base.mp3 et m_*.mp3
+   373555 | Harp - A2 (KSHarp_A2_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373556 | Harp - A4 (KSHarp_A4_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373560 | Harp - B5 (KSHarp_B5_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373563 | Harp - C5 (KSHarp_C5_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373565 | Harp - D4 (KSHarp_D4_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373566 | Harp - D6 (KSHarp_D6_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373567 | Harp - E3 (KSHarp_E3_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373568 | Harp - E5 (KSHarp_E5_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373570 | Harp - E#4 (KSHarp_F4_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373572 | Harp - F#3 (KSHarp_G3_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373573 | Harp - F#5 (KSHarp_G5_mf.wav) | Samulis | base.mp3 et m_*.mp3
+   373577 | Marimba - B3 (Marimba_hit_Outrigger_B2_loud_01.wav) | Samulis | base.mp3 et m_*.mp3
+   373585 | Marimba - F#3 (Marimba_hit_Outrigger_G2_loud_01.wav) | Samulis | base.mp3 et m_*.mp3
+   375616 | Cowbell (cowbell_mf_1.wav) | Samulis | a_neige.mp3
+   379251 | birds singing II | 13F_Panska_Petruzelova_Anna | a_forest.mp3
+   380040 | VariousBirds.wav | edsward | a_forest.mp3
+   380273 | Ice Cubes Drop Glass 04.wav | Glitchedtones | base.mp3 et m_*.mp3
+   381377 | Orchestra Tune-Up 1.mp3 | FunWithSound | a_theatre.mp3
+   386116 | Anvil - Lokomo A 100 kg - Forging hot steel 1 time | ldezem | a_usine.mp3
+   386202 | Ratchet - Vlc - Tighten 4 | ldezem | a_usine.mp3
+   386206 | Ratchet - Stahlwille - Tighten 1 | ldezem | a_nuit.mp3, a_usine.mp3
+   387949 | Water splash & drops 3 | giddster | a_dark.mp3, a_gouffre.mp3
+   388310 | Delft chimes 1 | jmdh | a_garden.mp3
+   388314 | Regency chimes 1 | jmdh | a_palais.mp3
+   388565 | Train Air Brake 02.wav | totalcult | a_usine.mp3
+   388725 | QLD Forest- Eastern Robin call | Inkahootz81 | a_forest.mp3
+   389432 | Tea Cup Clank.wav | RossBell | base.mp3 et m_*.mp3
+   390330 | Glass Taps 170428_1484.wav | megashroom | base.mp3 et m_*.mp3
+   390849 | RustlingLeaves01.wav | nickyg11p | a_garden.mp3
+   390858 | RockScrape03.wav | nickyg11p | base.mp3 et m_*.mp3
+   393571 | 20170516 Applause in a small classical music recital | kijjaz | a_theatre.mp3
+   394657 | mourezebellsHPF1.wav | AGC66 | a_garden.mp3, a_port.mp3
+   394911 | plates on the sink | nikviolinist97 | a_tavern.mp3
+   395042 | Turn crank_Old_Metal_Machine_Loop.wav | AslakHostaker | a_usine.mp3
+   395222 | crickets2.wav | AGC66 | a_nuit.mp3
+   395629 | swifts.wav | BeeProductive | a_cloitre.mp3
+   398734 | owl.wav | Anthousai | a_nuit.mp3
+   399070 | Crowd Waiting Menin Gate 2016.wav | Stitlown | a_theatre.mp3
+   402465 | Door Open Close Heavy Wooden Hard Loud Creak Seal Theatre | LampEight | a_tavern.mp3
+   403058 | laughs | wrc4all | a_theatre.mp3
+   404477 | Glass Clink.wav | Trainscough5407 | a_palais.mp3, base.mp3 et m_*.mp3
+   406270 | hit - wooden 04.wav | Anthousai | base.mp3 et m_*.mp3
+   406271 | hit - wooden 03.wav | Anthousai | base.mp3 et m_*.mp3
+   406272 | hit - wooden 02.wav | Anthousai | base.mp3 et m_*.mp3
+   406273 | hit - wooden 01.wav | Anthousai | base.mp3 et m_*.mp3
+   406274 | hit - wooden 08.wav | Anthousai | base.mp3 et m_*.mp3
+   406275 | hit - wooden 07.wav | Anthousai | base.mp3 et m_*.mp3
+   406276 | hit - wooden 06.wav | Anthousai | base.mp3 et m_*.mp3
+   406277 | hit - wooden 05.wav | Anthousai | base.mp3 et m_*.mp3
+   406278 | hit - wooden 09.wav | Anthousai | base.mp3 et m_*.mp3
+   406716 | Tea Cups Clinking_quiet and soft.wav | tlcolbe | base.mp3 et m_*.mp3
+   406720 | Water pouring into tea cups_tea cup set down in middle.wav | tlcolbe | a_tavern.mp3
+   408741 | Alarm clock ticking.wav | straget | a_garden.mp3, base.mp3 et m_*.mp3
+   410404 | Fire.000924_0418.wav | AlexanderChe | a_tavern.mp3
+   410616 | Sewing machine | tutenchwimse | a_usine.mp3
+   411846 | WIND CROSSING REEDS - 2 | SamuelGremaud | a_desert.mp3
+   414260 | windingOldAlarmClock.wav | tenkism | a_usine.mp3
+   414710 | Morning birds | fauzansensei | a_forest.mp3, a_garden.mp3
+   415136 | singing bowl - single strike 5 | s-light | a_gouffre.mp3
+   415137 | singing bowl - single strike 4 | s-light | a_gouffre.mp3, a_ombres.mp3
+   418274 | Fire_Wood_Crackle_Dry.WAV | 29chaza | a_ombres.mp3, a_palais.mp3, a_tavern.mp3
+   418520 | put_down_a_fork.wav | 14FPanskaKremenakova_Marie | base.mp3 et m_*.mp3
+   418523 | put_down_a_plate.wav | 14FPanskaKremenakova_Marie | base.mp3 et m_*.mp3
+   419469 | 11 - coins on a table.wav | 14G_Panska_Vagnerova_Adela | base.mp3 et m_*.mp3
+   419929 | Stream.wav | 14FPanskaSilovsky_Petr | a_forest.mp3
+   420312 | wind32.m4a | tonik-95 | a_neige.mp3, a_ombres.mp3, a_sky.mp3
+   424249 | Wind Chimes Raw | mogalini | a_ombres.mp3, a_sky.mp3
+   427085 | Forest Birds singing | Maxyspb | a_forest.mp3
+   427389 | Glass Tap | zembacraftworks | base.mp3 et m_*.mp3
+   429156 | great_tit.wav | isbeorn | a_forest.mp3, a_garden.mp3
+   429175 | BELLS | SamuelGremaud | a_cloitre.mp3
+   429185 | SCOPS OWL - 1 | SamuelGremaud | a_nuit.mp3
+   434196 | woodpecker.wav | goinon | a_forest.mp3
+
+2. Sons déjà présents dans le jeu, licence CC0 1.0 : « Casino Audio 1.1 » de Kenney (kenney.nl), dossier cas ; bruits de bois et de métal et pions qui vacillent publiés sur OpenGameArt (opengameart.org), dossiers wm et wob.
+   Fichiers utilisés :
+   cas/card-fan-1.ogg, cas/card-fan-2.ogg, cas/card-slide-1.ogg, cas/card-slide-2.ogg, cas/card-slide-3.ogg, cas/card-slide-4.ogg, cas/card-slide-5.ogg, cas/card-slide-6.ogg, cas/card-slide-7.ogg, cas/card-slide-8.ogg, cas/chip-lay-1.ogg, cas/chip-lay-2.ogg, cas/chip-lay-3.ogg, cas/chips-collide-1.ogg, cas/chips-collide-2.ogg, cas/chips-stack-1.ogg, cas/chips-stack-3.ogg, wm/lock_open_01.ogg, wm/metal_hit_01.ogg, wm/metal_hit_02.ogg, wm/metal_hit_03.ogg, wm/metal_hit_04.ogg, wm/metal_hit_05.ogg, wm/wood_close_01.ogg, wm/wood_cracking_01.ogg, wm/wood_squeak_01.ogg, wm/wood_squeak_02.ogg, wob/wobble02.ogg, wob/wobble04.ogg, wob/wobble05.ogg
+

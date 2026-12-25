@@ -1,0 +1,9 @@
+{
+ "apiKey": "AIzaSyDNeqKlSy676SIs0HPq2L0oDBo13ZViQB8",
+ "projectId": "echiquier-des-ombres",
+ "appId": "1:1094464153310:web:c9a588c479165c203ec44f",
+ "authDomain": "le-prince-du-jeu.github.io",
+ "base": "https://echiquier-des-ombres-default-rtdb.europe-west1.firebasedatabase.app",
+ "google": false,
+ "confidentialite": "confidentialite.html"
+}

@@ -1,0 +1,24 @@
+MUSIQUES DU PRINCE DU JEU
+
+Tous les morceaux sont de Kevin MacLeod (incompetech.com), sous licence Creative Commons Attribution 4.0 :
+https://creativecommons.org/licenses/by/4.0/
+Modifications : volume égalisé, compression en MP3, silences retirés ; « Bushwick Tarantella » et « Lord of the Land » raccourcis avec un fondu.
+
+   local.mp3 : « Local Forecast », Kevin MacLeod
+   bossa.mp3 : « Bossa Antigua », Kevin MacLeod
+   carefree.mp3 : « Carefree », Kevin MacLeod
+   backbay.mp3 : « Backbay Lounge », Kevin MacLeod
+   lobby.mp3 : « Lobby Time », Kevin MacLeod
+   lemon.mp3 : « Easy Lemon », Kevin MacLeod
+   gymno.mp3 : « Gymnopédie n° 1 », Kevin MacLeod (d'après Erik Satie)
+   harp.mp3 : « Evening Fall », Kevin MacLeod
+   forest.mp3 : « Magic Forest », Kevin MacLeod
+   pippin.mp3 : « Pippin the Hunchback », Kevin MacLeod
+   taren.mp3 : « Bushwick Tarantella », Kevin MacLeod
+   frost.mp3 : « Frost Waltz », Kevin MacLeod
+   desertc.mp3 : « Desert City », Kevin MacLeod
+   dreamy.mp3 : « Dreamy Flashback », Kevin MacLeod
+   lord.mp3 : « Lord of the Land », Kevin MacLeod
+   snitch.mp3 : « Sneaky Snitch », Kevin MacLeod
+   trio.mp3 : « Trio for Piano, Cello and Clarinet », Kevin MacLeod
+   armies.mp3 : « Five Armies », Kevin MacLeod

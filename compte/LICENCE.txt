@@ -1,0 +1,14 @@
+Fichiers de ce dossier
+
+service.js     Contient Firebase JavaScript SDK (@firebase/app, @firebase/auth), Copyright Google LLC.
+               Licence Apache 2.0 : http://www.apache.org/licenses/LICENSE-2.0
+               Code source : https://github.com/firebase/firebase-js-sdk
+               Contient idb, Copyright Jake Archibald, licence ISC, et tslib, Copyright Microsoft, licence 0BSD.
+
+bouton.woff2   Google Sans, graisse 500, réduite aux lettres de « Continuer avec Google ».
+               Copyright 2025 The Google Sans Project Authors (https://github.com/googlefonts/googlesans)
+               Licence SIL Open Font License 1.1 : https://openfontlicense.org
+
+g.png          Logo de Google, fourni par Google pour le bouton « Continuer avec Google » :
+               https://developers.google.com/identity/branding-guidelines
+               Marque de Google LLC. Ne pas modifier, ne pas utiliser ailleurs.

@@ -1,0 +1,9 @@
+{
+ "apiKey": "AIzaSyDNeqKlSy676SIs0HPq2L0oDBo13ZViQB8",
+ "authDomain": "le-prince-du-jeu.github.io",
+ "databaseURL": "https://echiquier-des-ombres-default-rtdb.europe-west1.firebasedatabase.app",
+ "projectId": "echiquier-des-ombres",
+ "storageBucket": "echiquier-des-ombres.firebasestorage.app",
+ "messagingSenderId": "1094464153310",
+ "appId": "1:1094464153310:web:c9a588c479165c203ec44f"
+}
