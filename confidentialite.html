@@ -32,6 +32,8 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <li>Avec un compte Google, elle est aussi enregistrée en ligne. Tu la retrouves sur tous tes appareils.</li>
 <li>Tu peux jouer en ligne sans compte et sans donner ton nom&nbsp;: le jeu t’en tire un au sort.</li>
 <li>Les autres voient ce nom, le visage que tu choisis, tes coups et les phrases toutes prêtes que tu dis, jamais ton nom ni ton adresse Google.</li>
+<li>Tu peux avoir des amis dans le jeu, si vous êtes d’accord tous les deux. Eux seuls peuvent t’écrire librement.</li>
+<li>Si tu as un compte Google et que tu dis oui, ton adresse e-mail rejoint la liste des inscrits. Une seule personne la lit&nbsp;: celle qui fait le jeu.</li>
 <li>Pas de publicité, pas de suivi. Rien n’est vendu.</li>
 <li>Tu peux tout effacer toi-même, à tout moment, sauf les parties de la couronne.</li>
 </ul>
@@ -45,11 +47,16 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <tr><th>Tes parties en ligne</th><td data-t="À quoi elle sert">Jouer contre quelqu’un&nbsp;: tes coups et leur heure, si tu es là en ce moment, ton niveau quand tu cherches quelqu’un, ton nom tiré au sort, le visage que tu choisis, et les phrases toutes prêtes que tu dis.</td><td data-t="Où elle est">Dans une autre base de Google en Europe (Belgique). L’autre personne les voit. Les parties pour la couronne, et le nom tiré au sort de qui la porte, sont visibles par tout le monde.</td></tr>
 <tr><th>Tes échanges à la brocante</th><td data-t="À quoi elle sert">Dans la brocante, un panneau montre les échanges proposés par les joueurs. Si tu y épingles un papier, les autres joueurs voient ton nom tiré au sort, le visage que tu as choisi, ton rang dans le jeu, la pièce que tu donnes et celle que tu cherches. Si tu prends un papier, la personne qui l’a épinglé voit ton nom tiré au sort et le visage que tu as choisi.</td><td data-t="Où elle est">Dans la même base que les parties en ligne, avec ton identifiant anonyme, ou celui de ton compte si tu en as un. Tout le monde peut lire le panneau, même sans compte. Le jeu lit ce panneau quand tu l’ouvres. Si tu as déjà un nom tiré au sort, il le lit dès que tu entres dans la brocante.</td></tr>
 <tr><th>Ton identifiant anonyme</th><td data-t="À quoi elle sert">Savoir quels coups sont les tiens. Il est créé quand tu appuies sur «&nbsp;Entrer&nbsp;» dans «&nbsp;Jouer en ligne&nbsp;», ou à ton premier échange sur le panneau de la brocante. Il ne contient ni nom, ni adresse.</td><td data-t="Où elle est">Dans ton navigateur, et dans le service de connexion de Google (Firebase Authentication), aux États-Unis.</td></tr>
-<tr><th>Ton adresse e-mail, ton nom et ta photo Google</th><td data-t="À quoi elle sert">Te reconnaître quand tu te connectes, et t’afficher quel compte est ouvert. Le jeu ne les recopie pas dans sa base et ne t’écrit jamais.</td><td data-t="Où elle est">Dans le service de connexion de Google (Firebase Authentication), aux États-Unis.</td></tr>
-<tr><th>Ton adresse IP et le type de ton navigateur</th><td data-t="À quoi elle sert">La sécurité&nbsp;: repérer les abus et les pannes.</td><td data-t="Où elle est">Dans les journaux de Google, quand tu as un compte ou que tu joues en ligne ou que tu ouvres le panneau de la brocante, et de l’hébergeur du site, GitHub (États-Unis).</td></tr>
+<tr><th>Ta présence en ligne</th><td data-t="À quoi elle sert">Compter les gens en ligne, et dire à tes amis que tu es là. Si tu as un nom en ligne ou un compte, le jeu note l’heure de ta visite, une fois par minute. Le compteur est public, mais il ne dit pas qui est là. La personne qui fait le jeu voit aussi ta dernière visite.</td><td data-t="Où elle est">Dans la même base que les parties en ligne.</td></tr>
+<tr><th>Tes amis et vos messages</th><td data-t="À quoi elle sert">Se retrouver et s’écrire. Seuls toi et ton ami voyez votre discussion. Les liens, les numéros de téléphone et les adresses sont refusés. La personne qui fait le jeu n’a pas de page pour lire vos messages. Comme elle s’occupe de la base, elle pourrait techniquement les voir&nbsp;: elle ne le fait pas, sauf si l’un de vous signale un problème.</td><td data-t="Où elle est">Dans la même base, en Europe.</td></tr>
+<tr><th>L’accord d’un parent</th><td data-t="À quoi elle sert">Avant ta première discussion, le jeu demande si tu as 15 ans. Il garde la date, et si un parent a donné son accord. Il ne garde pas ton âge.</td><td data-t="Où elle est">Dans la même base.</td></tr>
+<tr><th>Tes signalements</th><td data-t="À quoi elle sert">Protéger les joueurs. Quand tu signales quelqu’un, une copie de vos vingt derniers messages part à la personne qui fait le jeu.</td><td data-t="Où elle est">Dans la même base. Elle seule les lit.</td></tr>
+<tr><th>Ton courrier</th><td data-t="À quoi elle sert">Écrire à la personne qui fait le jeu, et lire sa réponse.</td><td data-t="Où elle est">Dans la même base. Vous deux seulement le lisez.</td></tr>
+<tr><th>Ton adresse e-mail, ton nom et ta photo Google</th><td data-t="À quoi elle sert">Te reconnaître quand tu te connectes, et t’afficher quel compte est ouvert. Le jeu te demande ensuite si ton adresse e-mail peut rejoindre la liste des inscrits, avec la date de ton inscription et de ta dernière visite. Si tu dis non, la liste garde ces dates sans ton adresse. Elle sert à savoir qui joue. Ton nom et ta photo ne sont jamais recopiés. Le jeu n’envoie pas d’e-mails.</td><td data-t="Où elle est">Dans le service de connexion de Google (Firebase Authentication), aux États-Unis. La liste des inscrits est dans la base des parties en ligne, en Europe (Belgique). Une seule personne peut la lire.</td></tr>
+<tr><th>Ton adresse IP et le type de ton navigateur</th><td data-t="À quoi elle sert">La sécurité&nbsp;: repérer les abus et les pannes.</td><td data-t="Où elle est">Dans les journaux de Google, à chaque visite, et de l’hébergeur du site, GitHub (États-Unis).</td></tr>
 </tbody>
 </table>
-<p>Se connecter est facultatif. Tant que tu ne te connectes pas, que tu ne joues pas en ligne et que tu n’ouvres pas le panneau de la brocante, rien n’est envoyé à Google.</p>
+<p>Se connecter est facultatif. Quand l’accueil s’affiche, le jeu demande à une base de Google combien de personnes sont en ligne, et s’il y a une lettre pour tous. Google voit alors ton adresse IP, sans nom ni compte. Rien d’autre ne part tant que tu ne te connectes pas, que tu ne joues pas en ligne et que tu n’ouvres pas le panneau de la brocante.</p>
 <p>Le jeu n’utilise aucun cookie de publicité ou de mesure. Il garde seulement dans ton navigateur ce qu’il faut pour fonctionner.</p>
 
 <h2>Combien de temps</h2>
@@ -59,24 +66,31 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <li>Une partie en ligne s’efface quand les deux personnes en sont sorties. Si une page s’est fermée trop tôt, elle s’efface dans l’année.</li>
 <li>Une partie pour la couronne reste&nbsp;: elle prouve qui la porte. On y lit des noms tirés au sort et des identifiants, jamais un vrai nom.</li>
 <li>Un papier disparaît du panneau de la brocante quand on le prend, quand on le retire, ou au bout de trois jours. S’il a été pris, la base le garde jusqu’à ce que la personne qui l’avait épinglé vienne chercher sa pièce. Un papier oublié s’efface en général au bout d’un mois, sinon dans l’année.</li>
+<li>Un message entre amis s’efface au bout de trente jours. Si aucun de vous deux ne revient, il part au ménage suivant, fait par la personne qui s’occupe du jeu.</li>
+<li>Le courrier et les signalements s’effacent au bout de six mois.</li>
+<li>Ta présence&nbsp;: le compteur t’oublie en quelques minutes. L’heure de ta dernière visite reste tant que tu gardes ton nom en ligne ou ton compte.</li>
 <li>Après une suppression, les copies de secours de Google disparaissent en 180 jours au plus.</li>
 <li>Journaux techniques&nbsp;: quelques semaines chez Google. L’hébergeur a ses propres durées.</li>
 </ul>
 
 <h2>Comment tout effacer</h2>
-<p>Dans le jeu, ouvre Réglages, puis Sauvegarde, et choisis <b>Supprimer mon compte et mes données</b>. Ta progression en ligne et ton compte sont effacés tout de suite. Coche la case si tu veux aussi vider ton appareil.</p>
-<p>Pour le jeu en ligne sans compte&nbsp;: ouvre «&nbsp;Jouer en ligne&nbsp;», touche ton nom, puis <b>Oublier ce nom</b>. Le nom tiré au sort, le visage choisi et ton identifiant anonyme sont effacés de ce navigateur, et tes papiers quittent le panneau de la brocante.</p>
+<p>Dans le jeu, ouvre Réglages, puis Sauvegarde, et choisis <b>Supprimer mon compte et mes données</b>. Ta progression en ligne, tes amis, vos messages, ton courrier, ton adresse dans la liste et ton compte sont effacés tout de suite. Coche la case si tu veux aussi vider ton appareil.</p>
+<p>Pour le jeu en ligne sans compte&nbsp;: ouvre «&nbsp;Jouer en ligne&nbsp;», touche ton nom, puis <b>Oublier ce nom</b>. Le nom tiré au sort, le visage choisi et ton identifiant anonyme sont effacés de ce navigateur, et tes papiers quittent le panneau de la brocante. Tes amis et vos messages s’effacent aussi.</p>
+<p>Pour une seule discussion&nbsp;: ouvre-la, touche <b>Un souci&nbsp;?</b>, puis choisis. Tu peux effacer, retirer, bloquer ou signaler.</p>
+<p>Pour ton adresse dans la liste des inscrits&nbsp;: Réglages, Sauvegarde, <b>Retirer mon adresse</b>.</p>
+<p>Deux choses restent après toi&nbsp;: un signalement en cours, six mois au plus, et le nom tiré au sort que garde quelqu’un qui t’a bloqué.</p>
 <p>Tu peux aussi retirer l’accès du jeu depuis ton compte Google&nbsp;: <a href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a>.</p>
 
 <h2>Tes droits</h2>
 <p>Tu peux demander à voir tes données, à les corriger, à les recevoir, à les effacer ou à limiter leur usage. Pour les recevoir tout de suite&nbsp;: Réglages, Sauvegarde, «&nbsp;Copier ma progression à la main&nbsp;».</p>
 <p>Pour toute question, écris à <a href="mailto:le-prince-du-jeu@googlegroups.com">le-prince-du-jeu@googlegroups.com</a>. Tu auras une réponse en un mois au plus.</p>
 <p>Si la réponse ne te convient pas, tu peux saisir la CNIL&nbsp;: <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">cnil.fr/fr/plaintes</a>.</p>
-<p>Si tu as moins de 15 ans, demande à un de tes parents avant de te connecter.</p>
+<p>Si tu as moins de 15 ans, demande à un de tes parents avant de te connecter, et avant d’écrire à tes amis. Un parent peut nous écrire à tout moment pour voir ou effacer les données de son enfant.</p>
+<p>Quelqu’un te gêne en ligne&nbsp;? Parles-en à un adulte. Tu peux aussi appeler le 3018&nbsp;: c’est gratuit et anonyme, tous les jours de 9&nbsp;h à 23&nbsp;h.</p>
 
 <h2>Qui est responsable</h2>
 <p>Le créateur du jeu, <a href="mailto:le-prince-du-jeu@googlegroups.com">le-prince-du-jeu@googlegroups.com</a>.</p>
-<p>Ce jeu enregistre ta progression parce que tu le demandes en te connectant, et tes parties en ligne parce que tu demandes à les jouer (article 6.1.b du RGPD). Les journaux de sécurité reposent sur l’intérêt légitime à protéger le service (article 6.1.f).</p>
-<p>Google (service Firebase) traite ces données pour le compte du jeu. Le service de connexion fonctionne aux États-Unis&nbsp;: Google LLC y applique l’accord entre l’Europe et les États-Unis sur la protection des données (Data Privacy Framework). Le site est hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Personne d’autre n’y a accès, sauf à ce que les autres voient de tes parties en ligne, et aucune décision n’est prise automatiquement à ton sujet.</p>
+<p>Ce jeu enregistre ta progression parce que tu le demandes en te connectant, et tes parties en ligne parce que tu demandes à les jouer. Il en va de même pour tes amis, tes messages et ton courrier (article 6.1.b du RGPD). Ton adresse n’entre dans la liste des inscrits qu’avec ton accord, que tu peux reprendre (article 6.1.a). Le compteur, les dates de visite et les signalements reposent sur l’intérêt légitime à faire vivre un jeu sûr (article 6.1.f). Les journaux de sécurité reposent sur l’intérêt légitime à protéger le service (article 6.1.f).</p>
+<p>Google (service Firebase) traite ces données pour le compte du jeu. Le service de connexion fonctionne aux États-Unis&nbsp;: Google LLC y applique l’accord entre l’Europe et les États-Unis sur la protection des données (Data Privacy Framework). Le site est hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Personne d’autre n’y a accès, sauf à ce que les autres voient de tes parties en ligne et à ce que tu écris à tes amis, et aucune décision n’est prise automatiquement à ton sujet.</p>
 </main>
 </html>
