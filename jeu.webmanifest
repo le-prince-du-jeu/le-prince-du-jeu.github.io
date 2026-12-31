@@ -1,0 +1,1 @@
+{"name": "Le Prince du jeu", "short_name": "Le Prince du jeu", "lang": "fr", "start_url": "./", "scope": "./", "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "background_color": "#1b120c", "theme_color": "#1b120c", "icons": [{"src": "icone.png", "sizes": "180x180", "type": "image/png"}, {"src": "icone.svg", "sizes": "any", "type": "image/svg+xml"}]}
