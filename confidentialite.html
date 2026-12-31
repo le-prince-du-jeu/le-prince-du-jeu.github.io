@@ -25,7 +25,7 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <main>
 <a href="./">Retour au jeu</a>
 <h1>Confidentialité</h1>
-<p class="d">Le Prince du jeu, mise à jour du 30 décembre 2026</p>
+<p class="d">Le Prince du jeu, mise à jour du 31 décembre 2026</p>
 
 <ul>
 <li>Tu peux jouer sans compte. Ta progression reste alors dans ton navigateur.</li>
@@ -34,7 +34,8 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <li>Les autres voient ce nom, le visage que tu choisis, tes coups et les phrases toutes prêtes que tu dis, jamais ton nom ni ton adresse Google.</li>
 <li>Tu peux avoir des amis dans le jeu, si vous êtes d’accord tous les deux. Eux seuls peuvent t’écrire librement.</li>
 <li>Si tu as un compte Google et que tu dis oui, ton adresse e-mail rejoint la liste des inscrits. Une seule personne la lit&nbsp;: celle qui fait le jeu.</li>
-<li>Pas de publicité, pas de suivi. Rien n’est vendu.</li>
+<li>Le jeu note ce qui bloque, sans jamais savoir qui joue. Tu peux couper cela dans les Paramètres.</li>
+<li>Pas de publicité, pas de suivi des personnes. Rien n’est vendu.</li>
 <li>Tu peux tout effacer toi-même, à tout moment, sauf les parties de la couronne.</li>
 </ul>
 
@@ -56,11 +57,12 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <tr><th>Tes signalements</th><td data-t="À quoi elle sert">Protéger les joueurs. Quand tu signales quelqu’un, une copie de vos vingt derniers messages part à la personne qui fait le jeu.</td><td data-t="Où elle est">Dans la même base. Elle seule les lit.</td></tr>
 <tr><th>Ton courrier</th><td data-t="À quoi elle sert">Écrire à la personne qui fait le jeu, et lire sa réponse.</td><td data-t="Où elle est">Dans la même base. Vous deux seulement le lisez.</td></tr>
 <tr><th>Ton adresse e-mail, ton nom et ta photo Google</th><td data-t="À quoi elle sert">Te reconnaître quand tu te connectes, et t’afficher quel compte est ouvert. Le jeu te demande ensuite si ton adresse e-mail peut rejoindre la liste des inscrits, avec la date de ton inscription et de ta dernière visite. Si tu dis non, la liste garde ces dates sans ton adresse. Elle sert à savoir qui joue. Ton nom et ta photo ne sont jamais recopiés. Le jeu n’envoie pas d’e-mails.</td><td data-t="Où elle est">Dans le service de connexion de Google (Firebase Authentication), aux États-Unis. La liste des inscrits est dans la base des parties en ligne, en Europe (Belgique). Une seule personne peut la lire.</td></tr>
+<tr><th>Les visites, sans nom</th><td data-t="À quoi elle sert">Améliorer le jeu&nbsp;: voir où l’on se perd, quel bouton ne répond pas, si l’image saccade. À chaque visite, le jeu tire un numéro au hasard et l’oublie quand tu pars. Avec ce numéro, il note&nbsp;: le jour et la partie de la journée, les écrans ouverts et leur durée, l’endroit des touches, les modes joués et leur résultat, la sorte d’appareil et la taille de l’écran, la vitesse, la version du jeu, les pannes, et si une progression existait déjà. Jamais ton nom, ton compte, ton nom de jeu, ni rien de ce que tu écris. Rien dans ces fiches ne relie deux visites entre elles, ni une visite à toi.</td><td data-t="Où elle est">Dans la base des parties en ligne, en Europe (Belgique). Une seule personne les lit&nbsp;: celle qui fait le jeu.</td></tr>
 <tr><th>Ton adresse IP et le type de ton navigateur</th><td data-t="À quoi elle sert">La sécurité&nbsp;: repérer les abus et les pannes.</td><td data-t="Où elle est">Dans les journaux de Google, à chaque visite, et de l’hébergeur du site, GitHub (États-Unis).</td></tr>
 </tbody>
 </table>
-<p>Se connecter est facultatif. Quand l’accueil s’affiche, le jeu demande à une base de Google combien de personnes sont en ligne, s’il y a une lettre pour tous, et si les tournois sont ouverts. Google voit alors ton adresse IP, sans nom ni compte. Rien d’autre ne part tant que tu ne te connectes pas, que tu ne joues pas en ligne. L’écran Clan demande aussi combien de clans sont ouverts.</p>
-<p>Le jeu n’utilise aucun cookie de publicité ou de mesure. Il garde seulement dans ton navigateur ce qu’il faut pour fonctionner.</p>
+<p>Se connecter est facultatif. Quand l’accueil s’affiche, le jeu demande à une base de Google combien de personnes sont en ligne, s’il y a une lettre pour tous, et si les tournois sont ouverts. Google voit alors ton adresse IP, sans nom ni compte. À part les visites sans nom, décrites plus haut, rien d’autre ne part tant que tu ne te connectes pas, que tu ne joues pas en ligne. L’écran Clan demande aussi combien de clans sont ouverts.</p>
+<p>Le jeu n’utilise aucun cookie de publicité ou de mesure. Il garde seulement dans ton navigateur ce qu’il faut pour fonctionner&nbsp;: les visites sans nom n’y laissent rien, sauf ton choix si tu les coupes.</p>
 
 <h2>Combien de temps</h2>
 <ul>
@@ -74,6 +76,7 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <li>Une demande à tes amis se cache au bout de sept jours, et s’efface à la suivante. Un cadeau s’efface quand ton ami l’a rangé. Le jour de tes cadeaux est gardé environ deux mois.</li>
 <li>Le courrier et les signalements s’effacent au bout de six mois.</li>
 <li>Ta présence&nbsp;: le compteur t’oublie en quelques minutes. L’heure de ta dernière visite reste tant que tu gardes ton nom en ligne ou ton compte.</li>
+<li>Les visites sans nom&nbsp;: soixante jours. Les plus vieilles s’effacent quand la personne qui fait le jeu ouvre son tableau.</li>
 <li>Après une suppression, les copies de secours de Google disparaissent en 180 jours au plus.</li>
 <li>Journaux techniques&nbsp;: quelques semaines chez Google. L’hébergeur a ses propres durées.</li>
 </ul>
@@ -84,6 +87,7 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 <p>Pour une seule discussion&nbsp;: ouvre-la, touche <b>Un souci&nbsp;?</b>, puis choisis. Tu peux effacer, retirer, bloquer ou signaler.</p>
 <p>Pour ton adresse dans la liste des inscrits&nbsp;: Réglages, Sauvegarde, <b>Retirer mon adresse</b>.</p>
 <p>Deux choses restent après toi&nbsp;: un signalement en cours, six mois au plus, et le nom en ligne que garde quelqu’un qui t’a bloqué.</p>
+<p>Pour les visites sans nom&nbsp;: ouvre Paramètres, Aide, et coupe <b>Aider à améliorer le jeu</b>. La fiche de ta visite s’efface, et plus rien ne part. Si ton navigateur demande de ne pas être suivi, c’est déjà coupé. Les fiches d’avant ne portent aucun nom&nbsp;: personne, pas même nous, ne peut retrouver les tiennes.</p>
 <p>Tu peux aussi retirer l’accès du jeu depuis ton compte Google&nbsp;: <a href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a>.</p>
 
 <h2>Tes droits</h2>
@@ -95,7 +99,7 @@ mark{padding:2px 8px;border-radius:4px;background:#ffd84d;color:#2a1a00;font-wei
 
 <h2>Qui est responsable</h2>
 <p>Le créateur du jeu, <a href="mailto:le-prince-du-jeu@googlegroups.com">le-prince-du-jeu@googlegroups.com</a>.</p>
-<p>Ce jeu enregistre ta progression parce que tu le demandes en te connectant, et tes parties en ligne parce que tu demandes à les jouer. Il en va de même pour tes amis, tes messages et ton courrier (article 6.1.b du RGPD). Ton adresse n’entre dans la liste des inscrits qu’avec ton accord, que tu peux reprendre (article 6.1.a). Le compteur, les dates de visite et les signalements reposent sur l’intérêt légitime à faire vivre un jeu sûr (article 6.1.f). Les journaux de sécurité reposent sur l’intérêt légitime à protéger le service (article 6.1.f).</p>
+<p>Ce jeu enregistre ta progression parce que tu le demandes en te connectant, et tes parties en ligne parce que tu demandes à les jouer. Il en va de même pour tes amis, tes messages et ton courrier (article 6.1.b du RGPD). Ton adresse n’entre dans la liste des inscrits qu’avec ton accord, que tu peux reprendre (article 6.1.a). Le compteur, les dates de visite et les signalements reposent sur l’intérêt légitime à faire vivre un jeu sûr (article 6.1.f). Les visites sans nom reposent sur l’intérêt légitime à réparer ce qui gêne les joueurs, et tu peux t’y opposer d’un geste (article 6.1.f). Les journaux de sécurité reposent sur l’intérêt légitime à protéger le service (article 6.1.f).</p>
 <p>Google (service Firebase) traite ces données pour le compte du jeu. Le service de connexion fonctionne aux États-Unis&nbsp;: Google LLC y applique l’accord entre l’Europe et les États-Unis sur la protection des données (Data Privacy Framework). Le site est hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Personne d’autre n’y a accès, sauf à ce que les autres voient de tes parties en ligne et à ce que tu écris à tes amis, et aucune décision n’est prise automatiquement à ton sujet.</p>
 </main>
 </html>
